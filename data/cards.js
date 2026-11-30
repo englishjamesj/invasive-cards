@@ -366,7 +366,7 @@ window.CARDS = [
         "b_path":  "Lampreys already live in every Great Lake. Found one elsewhere? Photograph it from a safe distance and, with an adult, send USGS NAS Report a Sighting. Some native lampreys are harmless, so clear photos matter.",
         "b_impacts":  "A sea lamprey clamps on with a sucker mouth of sharp teeth and drinks fish blood. Just one can kill about 40 pounds of fish, and lampreys helped collapse Great Lakes fisheries.",
         "b_detect":  "Lampreys leave round wounds on fish, and traps count adults. USGS scientists analyzed decades of both. When treatments slipped between 2020-22, adult lamprey numbers rose across lakes.",
-        "b_manage":  "The Greal Lakes Fishery Commission leads control. Partners apply lampricide, a chemical that kills larvae (young lamprey), and runs traps. USGS helps by developing tools, including the Upper Midwest Environmental Sciences Center that developed a scent bait that lures females and a lampricide (a chemical that specifically targets lamprey larvae before they develop into parasitic adults).",
+        "b_manage":  "The Great Lakes Fishery Commission leads control. Partners apply lampricide, a chemical that kills larvae (young lamprey), and run traps. USGS helps by developing tools. Scientists at the Upper Midwest Environmental Sciences Center work on the lampricide. Scientists at the Great Lakes Science Center work on the scent bait that lures females. ",
         "b_qr":  "https://www.usgs.gov/publications/invasive-species-control-and-management-sea-lamprey-story",
         "b_photo_credit":  "Photos: USGS",
         "b_map_credit":  "Map: USGS NAS, 2026 (accessed 11/6/2026); Great Lakes Fishery Commission",
