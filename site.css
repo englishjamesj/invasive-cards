@@ -377,13 +377,18 @@ sup.dag a:hover,a.dag:hover{text-decoration:underline}
 .mixes li{margin:4px 0}
 @media (max-width:860px){.role4{grid-template-columns:1fr}}
 /* ---- responsive ---- */
+/* 2026-12-08: the fanned hero cards are ~530px wide, so stack the hero below 1100px (cards above text) */
+@media (max-width:1100px){
+  .hero .wrap{grid-template-columns:1fr;gap:10px}
+  .hero-stage{height:430px;order:-1}
+}
 @media (max-width:860px){
   .stat-row{grid-template-columns:1fr}
   .hz-grid{grid-template-columns:1fr;gap:26px}
   .hz-story{grid-template-columns:1fr}
   .hz-arrow{transform:rotate(90deg);justify-self:center}
   .hero .wrap{grid-template-columns:1fr;gap:10px}
-  .hero-stage{height:320px;order:-1}
+  .hero-stage{height:430px;order:-1}
   .pitch-grid{grid-template-columns:1fr}
   .idea-demo{grid-template-columns:1fr;gap:22px}
   .review{grid-template-columns:1fr}
